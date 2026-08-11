@@ -12,9 +12,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#16242C; --tinta2:#5B6E77; --paper:#F7F9F8; --card:#FFFFFF;
-  --rule:#E3E9E8; --rule2:#EFF3F2;
-  --azul:#1D6377; --azul-cl:#A8C6CF; --verde:#12805E; --vermelho:#C0503E; --ambar:#C98B22;
+  --ink:#002A70; --tinta2:#5B6B8C; --paper:#F1F3F8; --card:#FFFFFF;
+  --rule:#DCE3EF; --rule2:#EAEEF6;
+  --azul:#00358E; --azul-cl:#9BB6E0; --verde:#1FA463; --vermelho:#C63B29; --ambar:#EE8B1F;
   --pad:clamp(18px,4vw,56px);
 }
 *{box-sizing:border-box}
@@ -92,17 +92,17 @@ section{padding-top:46px;scroll-margin-top:110px}
 .frans{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px}
 .fcard{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--azul);
   border-radius:8px;padding:15px 16px 0;display:flex;flex-direction:column;min-height:236px}
-.fcard.dest{border-top-color:#2FA8D6;box-shadow:0 0 0 1px #BFE4F2 inset}
+.fcard.dest{border-top-color:#2FA8D6;box-shadow:0 0 0 1px #B9E1F4 inset}
 .fcard ul{margin:0 0 auto;padding-left:17px}
 .fcard li{font-size:12.5px;font-weight:600;color:var(--azul);line-height:1.5;letter-spacing:-.01em}
-.fcard.dest li{color:#1B87B5}
+.fcard.dest li{color:#2FA8D6}
 .fcard .pc{font-family:Archivo;font-size:31px;font-weight:700;color:var(--azul);letter-spacing:-.03em;margin-top:14px;line-height:1}
-.fcard.dest .pc{color:#1B87B5}
+.fcard.dest .pc{color:#2FA8D6}
 .fcard .lg{font-size:10.5px;color:var(--tinta2);margin-top:2px}
 .fcard .yy{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;margin:7px 0 12px}
 .fcard .rod{margin:0 -16px;background:var(--azul);color:#fff;padding:9px 14px;border-radius:0 0 5px 5px;
   font-family:Archivo;font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
-.fcard.dest .rod{background:#1B87B5}
+.fcard.dest .rod{background:#2FA8D6}
 
 /* barras */
 .lista{display:flex;flex-direction:column;gap:11px}
@@ -148,7 +148,7 @@ th:first-child{text-align:left}
 td{padding:9px 8px;border-bottom:1px solid var(--rule2);text-align:right;
   font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
 td:first-child{text-align:left;font-family:Inter,sans-serif;font-weight:500;white-space:normal}
-tr.sel td{background:#F2F7F8}
+tr.sel td{background:#EDF2FB}
 tr.tot td{border-top:2px solid var(--ink);border-bottom:0;font-weight:700}
 .rolagem{max-height:430px;overflow:auto}
 
@@ -159,7 +159,7 @@ tr.tot td{border-top:2px solid var(--ink);border-bottom:0;font-weight:700}
   justify-content:center;color:#fff;font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600}
 
 /* ===== modernização ===== */
-.topo{background:linear-gradient(135deg,#FFFFFF 0%,#EDF3F4 60%,#E4EEF0 100%);border-bottom:1px solid var(--rule)}
+.topo{background:linear-gradient(135deg,#FFFFFF 0%,#E9EEF7 60%,#DFE7F4 100%);border-bottom:1px solid var(--rule)}
 .card,.kpi,.headline,.fcard{border-radius:14px;box-shadow:0 1px 2px rgba(22,36,44,.04),0 6px 18px -12px rgba(22,36,44,.18);
   transition:box-shadow .22s ease,transform .22s ease}
 .card:hover,.kpi:hover,.fcard:hover{box-shadow:0 2px 4px rgba(22,36,44,.05),0 14px 32px -16px rgba(22,36,44,.3);transform:translateY(-2px)}
@@ -175,7 +175,7 @@ body.anim .trilho i{animation:cresce .55s cubic-bezier(.22,.8,.3,1) both}
 body.anim .dvn i,body.anim .dvp i{animation:cresce .5s cubic-bezier(.22,.8,.3,1) both}
 .dvn i{transform-origin:right}
 tbody tr{transition:background .15s}
-tbody tr:hover td{background:#F3F8F9}
+tbody tr:hover td{background:#EEF3FB}
 th.ord{color:var(--azul);font-weight:700}
 th[data-s]{cursor:pointer;user-select:none}
 th[data-s]:hover{color:var(--azul)}
@@ -189,13 +189,13 @@ body.anim .pilha i{animation:cresce .6s cubic-bezier(.22,.8,.3,1) both}
 .leg{display:flex;gap:14px;flex-wrap:wrap;font-size:11.5px;color:var(--tinta2);margin-top:14px}
 .leg span{display:inline-flex;align-items:center;gap:5px}
 .leg u{width:10px;height:10px;border-radius:3px;text-decoration:none}
-.metahero{background:linear-gradient(135deg,var(--azul) 0%,#144E5F 55%,#0F3D4B 100%);color:#fff;border-radius:16px;
+.metahero{background:linear-gradient(135deg,var(--azul) 0%,#00358E 55%,#002A70 100%);color:#fff;border-radius:16px;
   padding:26px 30px;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center;
   box-shadow:0 18px 40px -22px rgba(29,99,119,.75)}
 @media(max-width:760px){.metahero{grid-template-columns:1fr;gap:16px}}
 .metahero .big{font-family:"IBM Plex Mono",monospace;font-size:clamp(38px,6vw,58px);font-weight:600;letter-spacing:-.04em;line-height:1}
-.metahero .leg2{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#A8C6CF}
-.metahero .txt{font-size:15.5px;line-height:1.6;color:#E4F0F2}
+.metahero .leg2{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9BB6E0}
+.metahero .txt{font-size:15.5px;line-height:1.6;color:#E6EDF9}
 .metahero .txt b{color:#fff;font-weight:600}
 .chart{width:100%;height:auto;display:block}
 .chart text{font-family:"IBM Plex Mono",monospace;font-size:10px;fill:var(--tinta2)}
@@ -204,14 +204,202 @@ body.anim .pilha i{animation:cresce .6s cubic-bezier(.22,.8,.3,1) both}
 .rodape{border-top:1px solid var(--rule);margin-top:56px;padding-top:18px;font-size:12px;color:var(--tinta2)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}
   body.anim section{opacity:1!important;transform:none!important}}
+
+/* ===================== IDENTIDADE EUROFARMA ===================== */
+:root{
+  --euro-navy:#002A70; --euro-azul:#00358E; --euro-medio:#2A6CC4;
+  --euro-ciano:#2A6CC4; --euro-amarelo:#FAE100; --euro-cinza:#F1F3F8; --euro-borda:#DCE3EF;
+}
+body{background:var(--euro-cinza)}
+
+/* faixa superior institucional */
+.topo{background:#fff;color:var(--euro-navy);padding:16px var(--pad) 14px;
+  border-bottom:0;position:relative}
+.topo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;
+  background:linear-gradient(90deg,var(--euro-azul) 0%,var(--euro-azul) 62%,var(--euro-amarelo) 62%,var(--euro-amarelo) 100%)}
+.topo h1{color:var(--euro-navy);font-size:clamp(21px,3vw,31px);letter-spacing:-.025em}
+.topo p{color:var(--tinta2);font-size:13px;margin-top:5px}
+.topo .eyebrow{color:var(--euro-azul);font-size:10.5px;letter-spacing:.18em;font-weight:600}
+.marca{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:10px}
+.marca img{height:38px;width:auto;display:block}
+.marca .lockup{font-family:Archivo,sans-serif;font-weight:700;font-size:23px;color:#fff;
+  letter-spacing:-.03em;display:flex;align-items:center;gap:9px}
+.marca .lockup .bolha{width:26px;height:26px;border-radius:50%;
+  background:conic-gradient(from 210deg,var(--euro-ciano),#00358E 55%,var(--euro-ciano));
+  box-shadow:inset 0 0 0 4px rgba(255,255,255,.92)}
+.marca .div{width:1px;height:24px;background:var(--euro-borda)}
+.marca .unid{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--tinta2)}
+.marca .lockup{color:var(--euro-azul)}
+
+/* barra de segmentação (estilo slicer) */
+.filtros{background:#fff;border-bottom:1px solid var(--euro-borda);
+  box-shadow:0 1px 3px rgba(14,33,72,.06);padding:10px var(--pad)}
+.chip,label.chip{border-radius:3px;border-color:var(--euro-borda);font-size:12.5px;padding:5px 12px}
+.chip:hover,label.chip:hover{border-color:var(--euro-medio);color:var(--euro-azul);background:#F4F8FF}
+.chip[aria-pressed="true"]{background:var(--euro-azul);border-color:var(--euro-azul)}
+.seg{border-radius:3px;border-color:var(--euro-borda)}
+.seg button{border-radius:2px}
+.seg button[aria-pressed="true"]{background:var(--euro-medio)}
+.navsec a{border-radius:3px}
+.navsec a.ativo{background:var(--euro-azul)}
+.filtros{border-top:0}
+
+/* blocos no padrão de painel */
+.card,.kpi,.headline,.fcard{border-radius:4px;border:1px solid var(--euro-borda);
+  box-shadow:0 1px 2px rgba(14,33,72,.07)}
+.card:hover,.kpi:hover,.fcard:hover{transform:none;
+  box-shadow:0 2px 10px rgba(14,33,72,.12)}
+.card{padding:0 18px 18px;border-top:3px solid var(--euro-azul)}
+.card h3{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--euro-azul);
+  padding:12px 0 0;border-bottom:0}
+.card .cap{margin-bottom:14px}
+.kpi{border-left:0;border-top:3px solid var(--euro-medio);padding:13px 15px}
+.kpi .t{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--tinta2);font-weight:600}
+.kpi .v{color:var(--euro-navy);font-size:25px}
+.kpis{gap:10px}
+.cab{border-bottom:2px solid var(--euro-azul);padding-bottom:7px;margin-bottom:14px;
+  display:flex;align-items:center;gap:10px}
+.cab h2{font-size:clamp(17px,2.2vw,22px);color:var(--euro-navy)}
+.cab::before{content:"";width:5px;height:19px;background:var(--euro-amarelo);flex:none;border-radius:1px}
+.headline{border-top:3px solid var(--euro-amarelo);border-radius:4px}
+.metahero{background:linear-gradient(100deg,var(--euro-navy) 0%,var(--euro-azul) 60%,#1F5BB5 100%);
+  border-radius:4px;box-shadow:0 6px 18px -10px rgba(14,33,72,.55)}
+.metahero .leg2{color:var(--euro-amarelo)}
+
+/* tabelas no padrão de matriz */
+th{background:#F4F6FC;color:var(--euro-azul);font-weight:700;padding:9px 8px;
+  border-bottom:2px solid var(--euro-azul);text-transform:uppercase;letter-spacing:.04em;font-size:10.5px}
+tbody tr:nth-child(even) td{background:#FAFBFE}
+tbody tr:hover td{background:#EDF2FB}
+tr.tot td{background:var(--euro-azul);color:#fff;border-top:0}
+tr.tot td .tag{background:rgba(255,255,255,.16);color:#fff}
+tr.sel td{background:#E6EDF9;box-shadow:inset 3px 0 0 var(--euro-amarelo)}
+
+/* barras e cartões de franquia */
+.trilho{border-radius:2px;background:#E7ECF6}
+.trilho i{border-radius:2px;background:var(--euro-medio)}
+.item.sel .trilho i{background:var(--euro-navy)}
+.pilha{border-radius:2px}
+.pz1{background:var(--euro-azul)} .pz2{background:var(--ambar)} .pz3{background:var(--verde)}
+.fcard{border-radius:4px;border-top:4px solid var(--euro-azul);padding:14px 15px 0}
+.fcard.dest{border-top-color:var(--euro-amarelo);box-shadow:0 0 0 1px #F3E9A8 inset}
+.fcard li{color:var(--euro-azul)}
+.fcard .pc{color:var(--euro-azul);font-family:Archivo}
+.fcard .rod{background:var(--euro-azul);border-radius:0 0 2px 2px;margin:0 -15px}
+.fcard.dest .rod{background:var(--euro-azul)}
+.fcard.dest .pc{color:var(--euro-azul)}
+.tag{border-radius:2px}
+.busca{border-radius:3px;border-color:var(--euro-borda)}
+.rodape{border-top:2px solid var(--euro-azul);color:var(--tinta2)}
+@media print{.topo{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+
+/* ===================== RESPONSIVO ===================== */
+/* impedir que conteúdo largo estoure a grade */
+.grid>*,.kpis>*,.frans>*{min-width:0}
+.item,.item>*{min-width:0}
+.dv>*{min-width:0}
+.card,.kpi,.fcard{max-width:100%}
+main,body{overflow-x:clip}
+.item .val{white-space:nowrap}
+.item .nome{min-width:0}
+.scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px;padding:0 4px}
+.scrollx table{min-width:440px}
+.scrollx::-webkit-scrollbar{height:6px}
+.scrollx::-webkit-scrollbar-thumb{background:#C3CEE2;border-radius:3px}
+
+/* tablet */
+@media(max-width:1024px){
+  :root{--pad:20px}
+  .kpis{grid-template-columns:repeat(auto-fit,minmax(158px,1fr))}
+  .frans{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+  .dv{grid-template-columns:1fr 118px 1fr}
+  .navsec{gap:8px}
+  .navsec a{font-size:11.5px;padding:4px 7px}
+}
+
+/* celular */
+@media(max-width:720px){
+  :root{--pad:14px}
+  body{font-size:14.5px}
+  .topo{padding:13px var(--pad) 11px}
+  .marca img{height:30px}
+  .marca .unid{font-size:9.5px;letter-spacing:.12em}
+  .topo p{font-size:12.5px}
+  .filtros{padding:9px 0 8px}
+  .fl{padding:0 var(--pad);gap:8px}
+  .fl .rot{display:none}
+  .chips{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;
+    padding:2px var(--pad) 4px;margin:0 calc(-1*var(--pad));max-width:100vw;flex:1 1 auto}
+  .chips::-webkit-scrollbar{display:none}
+  .chip,label.chip{scroll-snap-align:start;padding:8px 13px;font-size:13px}
+  .navsec{width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;
+    padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .navsec::-webkit-scrollbar{display:none}
+  .navsec a{white-space:nowrap}
+  .seg button{padding:7px 12px}
+  section{padding-top:26px;scroll-margin-top:150px}
+  .kpis{grid-template-columns:1fr 1fr;gap:8px}
+  .kpi{padding:11px 12px}
+  .kpi .v{font-size:20px}
+  .kpi .t{font-size:10px}
+  .kpi .s{font-size:11px}
+  .card{padding:0 13px 15px}
+  .grid{gap:12px}
+  .headline{padding:18px 16px}
+  .headline .big{font-size:34px}
+  .headline .txt,.metahero .txt{font-size:14.5px}
+  .metahero{padding:20px 17px}
+  .metahero .big{font-size:34px}
+  .frans{grid-template-columns:1fr 1fr;gap:9px}
+  .fcard{min-height:0;padding:12px 12px 0}
+  .fcard li{font-size:11.5px}
+  .fcard .pc{font-size:26px}
+  .fcard .rod{font-size:11px;padding:8px 11px;margin:0 -12px}
+  .dv{grid-template-columns:1fr 92px 1fr}
+  .dvmid{font-size:11px;padding:0 3px}
+  .dvmid small{font-size:9.5px}
+  .dvn b,.dvp b{font-size:10px}
+  .dvcab{font-size:9px}
+  table{font-size:12.5px}
+  td,th{padding:7px 6px}
+  .item .nome{font-size:12.5px}
+  .item .val{font-size:12px}
+  .rolagem{max-height:340px}
+  .diz{font-size:13.5px}
+  .leg{font-size:11px;gap:10px}
+}
+
+/* celular estreito */
+@media(max-width:400px){
+  .kpis{grid-template-columns:1fr}
+  .frans{grid-template-columns:1fr}
+  .dv{grid-template-columns:1fr 78px 1fr}
+}
+
+/* telas grandes */
+@media(min-width:1500px){ main{max-width:1500px} }
+
+/* toque: sem hover fantasma */
+@media(hover:none){
+  .card:hover,.kpi:hover,.fcard:hover{transform:none;box-shadow:0 1px 2px rgba(14,33,72,.07)}
+  tbody tr:hover td{background:inherit}
+}
+
 </style>
 </head>
 <body>
 
 <header class="topo">
-  <div class="eyebrow">Linha Dinâmica · Distrital 1950 — Fernanda Dias Martins</div>
+  <div class="marca">
+    <img src="logo-eurofarma.png" alt="Eurofarma" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'lockup',innerHTML:'<span class=\'bolha\'></span>eurofarma'}))">
+    <span class="div"></span>
+    <span class="unid">Força de Vendas · Linha Dinâmica</span>
+  </div>
+  <div class="eyebrow">Distrital 1950 — Fernanda Dias Martins</div>
   <h1>Resultado fechado de Julho / 2026</h1>
-  <p>Cada bloco tem uma frase explicando o que o número quer dizer. Use os botões abaixo para ver a Distrital inteira ou só o seu setor.</p>
+  <p>Painel de acompanhamento comercial. Selecione o seu setor na barra abaixo para ver todos os blocos com os seus números.</p>
 </header>
 
 <div class="filtros">
@@ -650,11 +838,11 @@ function renderYtd(){
   const rot=['jan','fev','mar','abr','mai','jun','jul'];
   let s=`<svg viewBox="0 0 ${W} ${H}" class="chart" role="img" aria-label="Acumulado do ano">`;
   [0,.5,1].forEach(f=>{const y=Y(max*f);
-    s+=`<line x1="${ml}" x2="${W-mr}" y1="${y}" y2="${y}" stroke="#EFF3F2"/><text x="${ml-8}" y="${y+3}" text-anchor="end">${curto(max*f)}</text>`;});
-  s+=`<path d="${path(a26)} L${X(6)} ${Y(0)} L${X(0)} ${Y(0)} Z" fill="#1D6377" opacity=".07"/>`;
-  s+=`<path d="${path(a25)}" fill="none" stroke="#A8C6CF" stroke-width="2.2" stroke-dasharray="5 4"/>`;
-  s+=`<path d="${path(a26)}" fill="none" stroke="#1D6377" stroke-width="2.6"/>`;
-  a26.forEach((v,i)=>s+=`<circle cx="${X(i)}" cy="${Y(v)}" r="3.2" fill="#1D6377"/>`);
+    s+=`<line x1="${ml}" x2="${W-mr}" y1="${y}" y2="${y}" stroke="#EAEEF6"/><text x="${ml-8}" y="${y+3}" text-anchor="end">${curto(max*f)}</text>`;});
+  s+=`<path d="${path(a26)} L${X(6)} ${Y(0)} L${X(0)} ${Y(0)} Z" fill="#2A6CC4" opacity=".09"/>`;
+  s+=`<path d="${path(a25)}" fill="none" stroke="#9BB6E0" stroke-width="2.2" stroke-dasharray="5 4"/>`;
+  s+=`<path d="${path(a26)}" fill="none" stroke="#00358E" stroke-width="2.8"/>`;
+  a26.forEach((v,i)=>s+=`<circle cx="${X(i)}" cy="${Y(v)}" r="3.2" fill="#00358E"/>`);
   rot.forEach((r,i)=>s+=`<text x="${X(i)}" y="${H-mb+16}" text-anchor="middle">${r}</text>`);
   s+=`<text x="${X(6)}" y="${Y(a26[6])-10}" text-anchor="end" class="d">2026 · ${curto(a26[6])}</text>`;
   s+=`<text x="${X(6)}" y="${Y(a25[6])+16}" text-anchor="end">2025 · ${curto(a25[6])}</text></svg>`;
@@ -747,6 +935,15 @@ function renderBricks(){
     `Os <b>10 maiores concentram ${nf(t10/tot*100,0)}%</b> do faturamento — é onde a frequência de visita rende mais.`;
 }
 
+// tabelas com rolagem horizontal no celular
+function envolverTabelas(){
+  document.querySelectorAll('main table').forEach(t=>{
+    if(t.parentElement.classList.contains('scrollx')) return;
+    const w=document.createElement('div'); w.className='scrollx';
+    t.parentElement.insertBefore(w,t); w.appendChild(t);
+  });
+}
+
 /* ---------- interatividade geral ---------- */
 // revelar seções ao rolar
 function revelarTudo(){document.querySelectorAll('main section').forEach(x=>x.classList.add('vis'));}
@@ -819,9 +1016,23 @@ document.addEventListener('keydown',e=>{
   bs[i].click(); bs[i].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
 });
 
+// link direto por setor: #s=1136 abre já filtrado
+function codigoDe(r){ return D.codigos[r] || ''; }
+function aplicarHash(){
+  const m = location.hash.match(/s=([\w-]+)/);
+  if(!m) return;
+  const alvo = decodeURIComponent(m[1]);
+  const achado = D.reps.find(r=>codigoDe(r)===alvo) || (alvo==='todos'?'TODOS':null);
+  if(!achado) return;
+  const b=[...document.querySelectorAll('#chips-rep .chip')].find(c=>c.dataset.r===achado);
+  if(b) b.click();
+}
+window.addEventListener('hashchange', aplicarHash);
+
 /* ---------- render ---------- */
 function render(){
   renderMes();renderMeta();renderEquipe();renderPpr();renderFran();renderDiv();renderYtd();renderProv();renderLojas();renderBricks();
+  envolverTabelas();
   ordenavel();
   filtrarTabela('busca-prov','tab-prov');
   filtrarTabela('busca-lojas','tab-lojas');
@@ -835,7 +1046,12 @@ chipsRep.innerHTML=['TODOS',...D.reps].map(r=>r==='TODOS'
   ?`<button class="chip" data-r="TODOS" aria-pressed="true">Distrital inteira</button>`
   :`<button class="chip" data-r="${r}" aria-pressed="false"><span class="cod">${D.codigos[r]||''}</span>${curtoNome(r)}</button>`).join('');
 chipsRep.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;
-  rep=b.dataset.r;chipsRep.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));render();});
+  rep=b.dataset.r;chipsRep.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));
+  const cod = rep==='TODOS' ? 'todos' : (D.codigos[rep]||'');
+  if(location.hash!=='#s='+cod) history.replaceState(null,'','#s='+cod);
+  render();
+  const topo=document.getElementById('mes');
+  if(topo && topo.scrollIntoView) try{ topo.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){}});
 
 const chipsRede=document.getElementById('chips-rede');
 chipsRede.innerHTML=D.grupos.map((n,i)=>
@@ -850,13 +1066,13 @@ document.getElementById('modo-fran').addEventListener('click',e=>{const b=e.targ
 document.getElementById('modo-prod').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   modoProd=b.dataset.m;document.querySelectorAll('#modo-prod button').forEach(c=>c.setAttribute('aria-pressed',c===b));renderDiv();});
 
-try{ render(); observar(); navAtiva(); }
+try{ render(); aplicarHash(); observar(); navAtiva(); }
 catch(err){
   console.error('Falha ao montar o painel:',err);
   document.body.classList.remove('anim');
   revelarTudo();
   const a=document.createElement('p');
-  a.style.cssText='background:#FDECEA;border:1px solid #C0503E;color:#8A2E20;padding:12px 16px;border-radius:10px;margin:16px 0';
+  a.style.cssText='background:#FDECEA;border:1px solid #C63B29;color:#8A2E20;padding:12px 16px;border-radius:10px;margin:16px 0';
   a.textContent='Parte do painel não carregou neste navegador. Tente abrir no Chrome ou Safari atualizado.';
   document.querySelector('main').prepend(a);
 }
